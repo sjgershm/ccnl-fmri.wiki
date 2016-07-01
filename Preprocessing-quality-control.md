@@ -8,6 +8,6 @@ Click on major landmarks (e.g., the ventricles) that are clearly visible in the 
 
 Second, look at the head motion time series:
 
-   ccnl_plot_movement(EXPT,subj)
+    ccnl_plot_movement(EXPT,subj)
 
 If there are translations greater than 4mm, consider discarding the subject. You can ignore the jumps between runs (which are indicated by vertical dashed lines).
