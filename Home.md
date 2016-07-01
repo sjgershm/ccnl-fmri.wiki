@@ -8,7 +8,7 @@ The fMRI analysis pipeline consists of the following modular steps:
 
 1. [Create structure containing info about your experiment](https://github.com/sjgershm/ccnl-fmri/wiki/Creating-the-EXPT-structure).
 
-2. Run preprocessing.
+2. [Run preprocessing](https://github.com/sjgershm/ccnl-fmri/wiki/Preprocessing).
 
 3. Preprocessing quality control (head motion and coregistration).
 
