@@ -30,3 +30,5 @@ The output should have the following form (specific to the model/subject/run und
     multi.pmod(1).name{1} = 'val';
     multi.pmod(1).param{1} = [-1 1];
     multi.pmod(1).poly{1} = 1;
+
+Onsets should be in seconds relative to the onset of the run. The pmod (parametric modulator) field is optional. See the SPM manual for more information about parametric modulators.
