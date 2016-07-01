@@ -6,7 +6,7 @@ The following toolboxes must be downloaded and added to the Matlab path (includi
 
 The fMRI analysis pipeline consists of the following modular steps:
 
-1. Create EXPT structure containing info about your experiment.
+1. [Create structure containing info about your experiment](https://github.com/sjgershm/ccnl-fmri/wiki/Creating-the-EXPT-structure).
 
 2. Run preprocessing.
 
