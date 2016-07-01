@@ -20,20 +20,12 @@ The create_multi function should have the following syntax:
 where:
 - model is an integer specifying which general linear model (GLM) to estimate.
 - subj is an integer specifying which subject is being analyzed
+- run is an integer specifying the run
 
+The output should have the following form (specific to the model/subject/run under consideration):
     multi.names{1} = 'stim';
     multi.onsets{1} = [10 20];
     multi.durations{1} = 0;
     multi.pmod(1).name{1} = 'val';
     multi.pmod(1).param{1} = [-1 1];
     multi.pmod(1).poly{1} = 1;
-
-    function multi = observebet_create_multi(model,subj,run)
-    
-        switch model
-        
-            case 1
-                % run 1
-                
-        end     
-
