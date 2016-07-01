@@ -1,8 +1,8 @@
 Welcome to the ccnl-fmri wiki!
 
 The following toolboxes must be downloaded and added to the Matlab path (including all subfolders):
-- SPM12 (http://www.fil.ion.ucl.ac.uk/spm/software/spm12/)
-- bspmview (http://www.bobspunt.com/bspmview/)
+- [SPM12](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/)
+- [bspmview](http://www.bobspunt.com/bspmview/)
 
 The fMRI analysis pipeline consists of the following modular steps:
 
