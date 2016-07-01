@@ -12,7 +12,7 @@ The fMRI analysis pipeline consists of the following modular steps:
 
 3. [Preprocessing quality control (head motion and coregistration)](https://github.com/sjgershm/ccnl-fmri/wiki/Preprocessing-quality-control).
 
-4. Fit general linear model.
+4. [Fit general linear model](https://github.com/sjgershm/ccnl-fmri/wiki/Fit-general-linear-model).
 
 5. Construct contrasts and perform group-level analysis.
 
