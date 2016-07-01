@@ -23,6 +23,7 @@ where:
 - run is an integer specifying the run
 
 The output should have the following form (specific to the model/subject/run under consideration):
+
     multi.names{1} = 'stim';
     multi.onsets{1} = [10 20];
     multi.durations{1} = 0;
