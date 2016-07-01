@@ -1,0 +1,19 @@
+Welcome to the ccnl-fmri wiki!
+
+The following toolboxes must be downloaded and added to the Matlab path (including all subfolders):
+- SPM12 (http://www.fil.ion.ucl.ac.uk/spm/software/spm12/)
+- bspmview (http://www.bobspunt.com/bspmview/)
+
+The fMRI analysis pipeline consists of the following modular steps:
+
+1. Create EXPT structure containing info about your experiment.
+
+2. Run preprocessing.
+
+3. Preprocessing quality control (head motion and coregistration).
+
+4. Fit general linear model.
+
+5. Construct contrasts and perform group-level analysis.
+
+6. Visualize results.
