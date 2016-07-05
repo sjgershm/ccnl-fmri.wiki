@@ -16,4 +16,4 @@ To run preprocessing, call:
 
     ccnl_fmri_preproc(EXPT,subjects)
 
-where ``subjects'' is a vector of subjects to preprocess (if omitted, it will preprocess all subjects).
+where `subjects` is a vector of subjects to preprocess (if omitted, it will preprocess all subjects).
