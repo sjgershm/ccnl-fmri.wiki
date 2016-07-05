@@ -13,14 +13,14 @@ The first step in the pipeline is to assemble some basic information about your 
     EXPT.subject(2).functional = {'run001.nii' 'run002.nii'};
     EXPT.subject(2).structural = 'struct.nii';          
 
-The create_multi function should have the following syntax:
+The `create_multi` function should have the following syntax:
 
     multi = create_multi(model,subj,run)
 
 where:
-- model is an integer specifying which general linear model (GLM) to estimate.
-- subj is an integer specifying which subject is being analyzed
-- run is an integer specifying the run
+- `model` is an integer specifying which general linear model (GLM) to estimate.
+- `subj` is an integer specifying which subject is being analyzed
+- `run` is an integer specifying the run
 
 The output should have the following form (specific to the model/subject/run under consideration):
 
@@ -31,4 +31,4 @@ The output should have the following form (specific to the model/subject/run und
     multi.pmod(1).param{1} = [-1 1];
     multi.pmod(1).poly{1} = 1;
 
-Onsets should be in seconds relative to the onset of the run. The pmod (parametric modulator) field is optional. See the SPM manual for more information about parametric modulators.
+Onsets should be in seconds relative to the onset of the run. The `pmod` (parametric modulator) field is optional. See the SPM manual for more information about parametric modulators.
