@@ -17,3 +17,7 @@ The fMRI analysis pipeline consists of the following modular steps:
 5. [Construct contrasts and perform group-level analysis](https://github.com/sjgershm/ccnl-fmri/wiki/Contrasts-and-group-level-analysis).
 
 6. [Visualize results](https://github.com/sjgershm/ccnl-fmri/wiki/Visualizing-results).
+
+For examples of using the pipeline in practice, see the README for:
+- [Uncertainty and exploration fMRI study](https://github.com/tomov/Exploration-Data-Analysis) ([paper](https://www.nature.com/articles/s41467-020-15766-z))
+- [Video game fMRI study](https://github.com/tomov/VGDL-fMRI-Data-Analysis)
